@@ -1,0 +1,15 @@
+# KV260 Drop-In MiSTer Core Manifest: Dkong
+id=dkong
+name=Dkong (MiSTer KV260)
+category=Arcade
+description=Upstream MiSTer-devel Dkong core ported to AMD Kria KV260 (URAM288 0-BRAM kit)
+bitstream=/lib/firmware/mister-dkong/mister_dkong_kv260.bit.bin
+dtbo=/lib/firmware/mister-dkong/mister_dkong_kv260.dtbo
+overlay=mister-dkong
+launcher=/usr/local/bin/kv260-hps-daemon
+args=--base 0x80000000 --core dkong
+hps_daemon=1
+hps_base=0x80000000
+config_section=dkong
+nvram_dir=/media/fat/config/nvram/dkong
+enabled=1
